@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment & Secrets
+.env
+**/.env
+frontend/.cert/
+
+# Build outputs & logs
+dist/
+**/dist/
+*.log
+.DS_Store
